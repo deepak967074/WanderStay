@@ -1,6 +1,6 @@
-# Airbnb Clone
+# WanderStay
 
-A full-stack Airbnb clone web application built using Node.js, Express.js, MongoDB, EJS, Passport.js, and Cloudinary.
+A full-stack property rental booking platform built using Node.js, Express.js, MongoDB, EJS, Passport.js, and Cloudinary.
 
 ## Features
 
