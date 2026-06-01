@@ -30,4 +30,4 @@ npm start
 
 ## Project Screenshot
 
-![Home Page](screenshots/image.png)
+![Home Page](screenshots/WanderStay.jpeg)
