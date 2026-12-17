@@ -1,0 +1,279 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+}
+
+.navbar {
+  height: 5rem;
+  background-color: white;
+}
+
+.fa-house {
+  color: #2563eb;
+  font-size: 2rem;
+}
+
+.nav-link {
+  color: #222222 !important;
+}
+
+h3 {
+  margin-left: 2rem;
+}
+
+/* footer */
+.f-info-links a {
+  text-decoration: none;
+  color: #222222;
+}
+.f-info-links a:hover {
+  text-decoration: underline;
+}
+.f-info-links,
+.f-info-socials,
+.f-info-brands {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f-info-socials i {
+  font-size: 1.2rem;
+  margin-right: 2rem;
+}
+
+.f-info {
+  text-align: center;
+  height: 8rem;
+  background-color: #ebebeb;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: space-evenly;
+}
+
+/* Cards */
+
+.listing-card {
+  border: none !important;
+  margin-bottom: 2rem;
+}
+.card-img-top {
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover !important;
+}
+.card-body {
+  padding: 0 !important;
+}
+.card-text p {
+  font-weight: 400 !important;
+}
+
+.listing-list {
+  text-decoration: none;
+}
+
+/* Card Effect */
+.card-img-overlay {
+  opacity: 0;
+}
+
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: white;
+}
+/* New page */
+.add-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+/* Edit page */
+.edit-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+/* Show iamge */
+
+.show-image {
+  height: 40vh;
+}
+
+.btn-edit {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+/* map */
+
+.map-container {
+  height: 400px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+.f-info-socials a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 1.5rem;
+  margin: 0 8px;
+  transition: 0.3s ease;
+}
+
+.f-info-socials a:hover {
+  transform: translateY(-4px);
+  display: inline-block;
+}
+
+.f-info-socials a:nth-child(1):hover {
+  color: #1877F2;
+}
+
+.f-info-socials a:nth-child(2):hover {
+  color: #E4405F;
+}
+
+.f-info-socials a:nth-child(3):hover {
+  color: #0A66C2;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.12);
+  }
+
+  .navbar-nav.ms-auto {
+    margin-left: 0 !important;
+  }
+
+  .navbar .search-inp {
+    padding: 0.5rem 1rem;
+  }
+
+  .navbar form.d-flex {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .navbar form.d-flex .search-inp {
+    min-width: 0;
+  }
+
+  #filters {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 0.5rem;
+  }
+
+  .filter {
+    min-width: 4.5rem;
+    margin-right: 1rem;
+  }
+
+  .taxe-toggels {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 767.98px) {
+  body {
+    font-size: 0.95rem;
+  }
+
+  .navbar {
+    height: auto;
+    min-height: 4.5rem;
+  }
+
+  .navbar-brand {
+    margin-right: 0;
+  }
+
+  h3 {
+    margin-left: 0;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .listing-card {
+    margin-bottom: 1.25rem;
+  }
+
+  .listing-card .card-img-top,
+  .show-image {
+    height: 16rem !important;
+  }
+
+  .map-container {
+    height: 300px;
+  }
+
+  .f-info {
+    height: auto;
+    min-height: 9rem;
+    gap: 0.5rem;
+    padding: 1.25rem 0.5rem;
+  }
+
+  .f-info-socials i {
+    margin-right: 0;
+  }
+
+  .btn,
+  .form-control {
+    min-height: 44px;
+  }
+
+  .table-responsive {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar-collapse {
+    width: 100%;
+  }
+
+  .navbar form.d-flex {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .navbar form.d-flex .search-inp,
+  .navbar form.d-flex .btn-search {
+    width: 100%;
+    margin: 0 !important;
+  }
+
+  .listing-card .card-img-top,
+  .show-image {
+    height: 14rem !important;
+  }
+
+  .taxe-toggels {
+    margin-left: 0;
+  }
+
+  .card.col-5 {
+    width: 100%;
+  }
+}
+

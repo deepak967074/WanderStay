@@ -1,0 +1,34 @@
+<% layout('layouts/admin') %>
+<header class="admin-header">
+  <div>
+    <h1>Admin Dashboard</h1>
+    <p>Overview of users, listings and reviews on WanderStay.</p>
+  </div>
+  <span class="admin-avatar">A &nbsp; admin</span>
+</header>
+
+<section class="admin-stat-grid">
+  <article class="admin-stat"><span>Total Users</span><strong><%= usersCount %></strong><small>Registered accounts</small></article>
+  <article class="admin-stat"><span>Total Listings</span><strong><%= listingsCount %></strong><small>Properties published</small></article>
+  <article class="admin-stat"><span>Total Reviews</span><strong><%= reviewsCount %></strong><small>Guest reviews</small></article>
+</section>
+
+<section class="admin-section">
+  <div class="admin-section-heading"><h2>Latest Listings</h2><a href="/admin/listings">View all</a></div>
+  <div class="table-responsive">
+    <table class="admin-table">
+      <thead><tr><th>Listing</th><th>Owner</th><th>Price / night</th><th>Actions</th></tr></thead>
+      <tbody>
+        <% recentListings.forEach(listing => { %>
+          <tr>
+            <td><strong><%= listing.title %></strong></td>
+            <td><%= listing.owner ? listing.owner.username : "Unknown" %></td>
+            <td>₹<%= Number(listing.price || 0).toLocaleString("en-IN") %></td>
+            <td><a class="btn btn-sm btn-outline-primary" href="/listings/<%= listing._id %>" target="_blank">View</a></td>
+          </tr>
+        <% }) %>
+        <% if (!recentListings.length) { %><tr><td colspan="4" class="text-muted">No listings yet.</td></tr><% } %>
+      </tbody>
+    </table>
+  </div>
+</section>

@@ -1,0 +1,6 @@
+<% layout('layouts/admin') %>
+<div class="d-flex justify-content-between align-items-center my-4"><h1>Reviews Management</h1><a class="btn btn-outline-secondary" href="/admin">Dashboard</a></div>
+<div class="table-responsive"><table class="table table-striped align-middle"><thead><tr><th>Review</th><th>Rating</th><th>Author</th><th>Listing</th><th>Date</th><th>Action</th></tr></thead><tbody>
+<% reviews.forEach(review => { %><tr><td><%= review.comment || "—" %></td><td><%= review.rating || "—" %> / 5</td><td><%= review.author ? review.author.username : "Unknown" %></td><td><%= titleByReviewId[String(review._id)] || "Listing unavailable" %></td><td><%= review.createdAt ? new Date(review.createdAt).toLocaleDateString() : "—" %></td><td><form method="POST" action="/admin/reviews/<%= review._id %>?_method=DELETE" onsubmit="return confirm('Delete this review?');"><button class="btn btn-sm btn-danger">Delete</button></form></td></tr><% }) %>
+<% if (!reviews.length) { %><tr><td colspan="6">No reviews found.</td></tr><% } %>
+</tbody></table></div>

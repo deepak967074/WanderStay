@@ -1,0 +1,10 @@
+<% layout('layouts/admin') %>
+<div class="d-flex justify-content-between align-items-center my-4"><h1>Users Management</h1><a class="btn btn-outline-secondary" href="/admin">Dashboard</a></div>
+<p class="text-muted">Deleting a user also deletes their listings and reviews. The configured admin account cannot be deleted here.</p>
+<div class="table-responsive"><table class="table table-striped align-middle"><thead><tr><th>Username</th><th>Email</th><th>Account</th><th>Action</th></tr></thead><tbody>
+<% users.forEach(user => { const isConfiguredAdmin = (user.email || "").trim().toLowerCase() === adminEmail; %>
+<tr><td><%= user.username %></td><td><%= user.email %></td><td><%= isConfiguredAdmin ? "Admin" : "User" %></td><td>
+<% if (!isConfiguredAdmin) { %><form method="POST" action="/admin/users/<%= user._id %>?_method=DELETE" onsubmit="return confirm('Delete this user and their listings/reviews? This cannot be undone.');"><button class="btn btn-sm btn-danger">Delete</button></form><% } else { %><span class="text-muted">Protected</span><% } %>
+</td></tr><% }) %>
+<% if (!users.length) { %><tr><td colspan="4">No users found.</td></tr><% } %>
+</tbody></table></div>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WanderStay Admin</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="/css/admin.css" />
+  </head>
+  <body>
+    <aside class="admin-sidebar">
+      <a class="admin-brand" href="/admin">
+        <i class="fa-solid fa-house"></i>
+        <span><strong>WanderStay</strong><small>Admin Panel</small></span>
+      </a>
+      <nav class="admin-nav">
+        <a href="/admin"><i class="fa-solid fa-table-columns"></i><span>Dashboard</span></a>
+        <a href="/admin/listings"><i class="fa-solid fa-house"></i><span>Manage Listings</span></a>
+        <a href="/admin/users"><i class="fa-solid fa-users"></i><span>Manage Users</span></a>
+        <a href="/admin/reviews"><i class="fa-solid fa-star"></i><span>Manage Reviews</span></a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <%- include("../includes/flash.ejs") %>
+      <%- body %>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
